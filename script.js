@@ -199,7 +199,7 @@
     }
     $$('.profile-tick').forEach(function (t) { t.remove(); });
     S.stops.forEach(function (s) {
-      if (!s.pin || !/^(wp-|deuna|athenaeum|strand|proxii)/.test(s.el.id)) return;
+      if (!s.pin || !/^(deuna|strand|lookacross|apg|athenaeum|proxii|eco225)/.test(s.el.id)) return;
       var t = document.createElement('span');
       t.className = 'profile-tick';
       t.style.left = X(s.scroll) / 6 + '%';

@@ -12,7 +12,7 @@ Existing codebase: static HTML, CSS and JavaScript with no build step. No JavaSc
 
 ## Users
 
-Primary: technical recruiters and hiring managers screening Aaryan Patel for 2027 internships and new-grad roles across product management (APM), data science, and AI engineering. The owner asked for a balanced profile rather than one of the three leading. They arrive from a resume link, LinkedIn, or GitHub, usually on a laptop and often on a phone, and decide in under ten seconds whether to keep reading. Secondary: founders, teammates, and collaborators checking who he is.
+Primary: technical recruiters and hiring managers screening Aaryan Patel for 2027 internships and new-grad roles across data science, machine learning, and AI engineering. The owner asked for no mention of product management roles. They arrive from a resume link, LinkedIn, or GitHub, usually on a laptop and often on a phone, and decide in under ten seconds whether to keep reading. Secondary: founders, teammates, and collaborators checking who he is.
 
 ## Product Purpose
 
@@ -20,7 +20,7 @@ A personal site that shows who Aaryan is and what he has built, in his own voice
 
 ## Positioning
 
-A third-year University of Toronto student (Economics with Data Analytics, minors in Computer Science and Statistics) who has already shipped as an Associate Product Manager at a payments orchestration company (DeUNA), builds AI systems for defense wargaming (Strand Analytica), co-built an AI storytelling platform for indie filmmakers (Athenaeum), and ships his own products (Proxii, Firsthand). A varsity rower from Menlo Park, California. The combination of product ownership, applied data work, hands-on AI engineering, and athletic discipline at this stage is the claim a peer could not copy.
+A third-year University of Toronto student (Economics with Data Analytics, minors in Computer Science and Statistics) who works as a Data Scientist at a payments orchestration company (DeUNA), builds AI systems for defense wargaming (Strand Analytica), built the backend of an AI storytelling platform for indie filmmakers (Athenaeum), and does empirical economics research (ECO225). A varsity rower from Menlo Park, California. The combination of applied data work, hands-on AI engineering, and athletic discipline at this stage is the claim a peer could not copy.
 
 ## Operating Context
 
@@ -28,14 +28,14 @@ Visited from a resume PDF, LinkedIn, GitHub profile, or a cold email. Read on la
 
 ## Capabilities and Constraints
 
-- Single page: introduction, experience, selected work, a note on payments and defense work, athletics, education and skills, contact. Resume download is the one feature the owner marked as required.
-- Headline items that must be prominent and clearly explained: DeUNA (payments ML optimizer, A/B testing, Associate PM), Athenaeum (AI storytelling platform, RAG, Dramaturg agent), Strand Analytica (AI wargaming for the UK Ministry of Defence and US Department of War), Proxii (spatial economics scoring app).
+- Single page: introduction, one glanceable experience section, projects, athletics, education and skills, contact. Resume download is the one feature the owner marked as required.
+- Headline items that must be prominent and clearly explained: DeUNA (Data Scientist; retry model, mixture-of-experts, A/B testing), Athenaeum (AI storytelling platform, RAG, Dramaturg agent), Strand Analytica (AI wargaming for the UK Ministry of Defence and US Department of War), Proxii (spatial economics scoring app). DeUNA and Strand Analytica are the two largest entries.
 - Owner's content rule (confirmed): keep the website broad. Do not publish specific metrics, dollar figures, or data results on the site; those stay in the resume. Do not make the site read as fintech-focused.
 - Confidentiality: DeUNA and Strand Analytica work is described at public, resume level only. No client details beyond what the resume states.
 - Never publish the phone number on the site. The resume PDF is the owner's call.
 - Must work without JavaScript (content visible), respect prefers-reduced-motion, and hold up at 360px wide. External resources only from pinned CDN URLs and Google Fonts.
 - Optional, not required: a dark theme; the rotating multi-language word effect from the previous site (the owner liked it, and did not mark it as a must-keep).
-- Undecided: whether the GitHub repo is renamed (Proxii-1 to Proxii), which affects project links later.
+- Projects not on the current resume (Firsthand, Auratune, Meal Planner) are not on the page. Proxii is the exception, kept at the owner's request (https://proxii.vercel.app, https://github.com/aaryanp35/Proxii-1).
 
 ## Brand Commitments
 
@@ -45,9 +45,9 @@ Visited from a resume PDF, LinkedIn, GitHub profile, or a cold email. Read on la
 
 ## Evidence on Hand
 
-- Resume, October 2026: `resume.pdf` (source of truth for roles, dates, projects, skills; metrics live here and not on the site).
-- Live projects: Proxii at https://proxii.vercel.app, repo https://github.com/aaryanp35/Proxii-1; Firsthand repo https://github.com/aaryanp35/firsthand; ECO225 paper (Google Doc) and code repo; Auratune and Meal Planner course repos.
-- Athletics facts from the previous site: University of Toronto varsity rowing; Norcal Crew team captain 2020 to 2024; U.S. Rowing Olympic Development Program; STEM outreach via Stem to Stern Rowing.
+- Resume, December 2026: `resume.pdf` (source of truth for roles, dates, projects, skills; metrics live here and not on the site).
+- ECO225 paper (Google Doc) and code repo.
+- Athletics facts from the resume: University of Toronto varsity rowing; Norcal Crew captain, multiple national championships; U.S. Rowing Olympic Development Program; Alumni and Fundraising Student Director.
 - No testimonials, press, or logos are on hand; do not fabricate any.
 
 ## Product Principles

@@ -1,13 +1,13 @@
 # Hi, I'm Aaryan Patel
 
-I build data and AI products, from payments infrastructure to AI storytelling tools. Based in Menlo Park, CA.
+I build machine learning models and AI systems, from payments to wargaming simulations. Based in Menlo Park, CA.
 
 My work at DeUNA and Strand Analytica is confidential, so it is not in public repos. The projects below are my own and course work.
 
 ## Currently
 
-- **Associate Product Manager, DeUNA.** DeUNA is a global payments platform for Fortune 100 companies, tech firms, airlines and quick-service restaurants across North America, Latin America and Europe. I own the machine learning optimizer for merchant-initiated transactions and its agentic workflows. Before that, as a Data Science Intern, I led A/B testing for payment request optimization, ran SQL analysis across Snowflake, Postgres and Redis, and built MVP reconciliation models (a gradient boosting ranker for transaction matching and a neural network schema detector).
-- **Implementation Engineering Intern, Strand Analytica.** Building custom harnesses and AI layers for AI wargaming simulations for the British Ministry of Defence and the US Department of War.
+- **Data Scientist, DeUNA.** Payments orchestration for Fortune 100, airline, e-commerce and SaaS and tech merchants. I built and deployed a retry predictor for merchant-initiated transactions and am designing a shift to a shared mixture-of-experts model. Before that, as a Data Science Intern, I led A/B testing for payment request optimization, ran SQL analysis across Snowflake, Postgres and Redis, and built MVP reconciliation models (a gradient boosting ranker for transaction matching and a neural network schema detector).
+- **Implementation Engineer, Strand Analytica.** Building custom harnesses and AI layers for AI wargaming simulations for the British Ministry of Defence and the US Department of War.
 - **University of Toronto**, third year. Economics with Data Analytics, with minors in Computer Science and Statistics. Student-athlete on the U of T rowing team.
 
 ## Selected work
@@ -28,7 +28,7 @@ My work at DeUNA and Strand Analytica is confidential, so it is not in public re
 - **AI:** Claude API, OpenRouter, MCP, RAG, agentic coding
 - **Data and infrastructure:** Snowflake, Postgres, Redis, Supabase, FastAPI, React, Vercel
 
-Always glad to talk about data, AI products, or rowing.
+Always glad to talk about data, AI, or rowing.
 
 ## Elsewhere
 
