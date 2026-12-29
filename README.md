@@ -16,9 +16,9 @@ Scroll position maps to elevation. One system drives the three-peak ridgelines, 
 | Zone | Content |
 |---|---|
 | Trailhead | Name, roles, highlights, portrait, resume and email |
-| Redwood canyon | The four headline points: DeUNA, Athenaeum, Strand Analytica, Proxii |
-| Oak and bay woodland | Experience, newest first |
-| Chaparral and serpentine | Smaller projects, Karl the Fog, athletics, education and skills |
+| Redwood canyon | Experience: DeUNA and Strand Analytica large, earlier roles small |
+| Oak and bay woodland | Projects: Athenaeum, Proxii and the ECO225 paper |
+| Chaparral and serpentine | Karl the Fog, rowing, education and skills |
 | East Peak | Contact: resume, email, and an at-a-glance list (hidden on phones) |
 
 Authored motion (transform, opacity and stroke-dashoffset only): a red-tailed hawk circling near the trailhead, contours that draw in zone by zone, pins that drop onto the trail, a lookout beacon near the summit, a warming sun, and a pair of quail crossing the chaparral. Scrolling is the browser's own (no scroll hijacking); the palette moves in 40 ft steps so it rarely repaints, and touch devices skip the fog drift and blur. Reduced motion renders a still, complete sheet.
