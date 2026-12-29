@@ -325,6 +325,7 @@ main {
 .stop-lead .stop-name { font-size: clamp(2.75rem, 6vw, 4.5rem); line-height: 0.95; }
 .stop-lead .stop-meta { flex-direction: column; margin-top: var(--s1); }
 .stop-lead .bullets { font-size: 1.125em; }
+.stop-lead .stop-role { margin-top: var(--s2); padding-top: var(--s2); border-top: 1px solid var(--sienna-line); margin-bottom: 0; color: var(--sienna); font-family: 'Big Shoulders Display', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 1.5rem; line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; }
 .bullets { list-style: disc; padding-left: 1.15em; }
 .bullets li + li { margin-top: 6px; }
 .bullets li::marker { color: var(--sienna); }

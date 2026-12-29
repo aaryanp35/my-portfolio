@@ -30,7 +30,7 @@ Visited from a resume PDF, LinkedIn, GitHub profile, or a cold email. Read on la
 
 - Single page: introduction, one glanceable experience section, projects, athletics, education and skills, contact. Resume download is the one feature the owner marked as required.
 - Headline items that must be prominent and clearly explained: DeUNA (Data Scientist; retry model, mixture-of-experts, A/B testing), Athenaeum (AI storytelling platform, RAG, Dramaturg agent), Strand Analytica (AI wargaming for the UK Ministry of Defence and US Department of War), Proxii (spatial economics scoring app). DeUNA and Strand Analytica are the two largest entries.
-- Owner's content rule (confirmed): keep the website broad. Do not publish specific metrics, dollar figures, or data results on the site; those stay in the resume. Do not make the site read as fintech-focused.
+- Owner's content rule (updated December 2026): the DeUNA entry shows the resume's headline figures (0.8pp, $230M projected, $300K). Keep the rest of the site broad. Do not make the site read as fintech-focused.
 - Confidentiality: DeUNA and Strand Analytica work is described at public, resume level only. No client details beyond what the resume states.
 - Never publish the phone number on the site. The resume PDF is the owner's call.
 - Must work without JavaScript (content visible), respect prefers-reduced-motion, and hold up at 360px wide. External resources only from pinned CDN URLs and Google Fonts.
@@ -45,7 +45,7 @@ Visited from a resume PDF, LinkedIn, GitHub profile, or a cold email. Read on la
 
 ## Evidence on Hand
 
-- Resume, December 2026: `resume.pdf` (source of truth for roles, dates, projects, skills; metrics live here and not on the site).
+- Resume, December 2026: `resume.pdf` (source of truth for roles, dates, projects, skills; the only source for figures on the site).
 - ECO225 paper (Google Doc) and code repo.
 - Athletics facts from the resume: University of Toronto varsity rowing; Norcal Crew captain, multiple national championships; U.S. Rowing Olympic Development Program; Alumni and Fundraising Student Director.
 - No testimonials, press, or logos are on hand; do not fabricate any.
@@ -53,7 +53,7 @@ Visited from a resume PDF, LinkedIn, GitHub profile, or a cold email. Read on la
 ## Product Principles
 
 1. Warm first, credible immediately: a recruiter should feel they met a person, then see the proof.
-2. Broad on the site, specific in the resume: the page names roles, problems, and what he built; numbers are one click away.
+2. Broad on the site, specific in the resume: the page names roles, problems, and what he built, with headline numbers only for DeUNA.
 3. Structure does the convincing: dates, roles, and clear project framing read in a skim without hover or animation.
 4. Personality with restraint: the Californian world is committed and recognizable, never a costume that slows reading.
 5. Honest and public: nothing on the page that the resume or a public repo cannot back.
